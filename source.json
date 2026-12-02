@@ -1,0 +1,46 @@
+{
+  "name": "CarKey 构建源",
+  "identifier": "com.xiaoan.carkey.source",
+  "sourceURL": "https://xananr.github.io/roewe-d7-key-builds/source.json",
+  "subtitle": "车钥匙开发构建",
+  "description": "车钥匙 iOS 客户端，包含后台蓝牙解锁 P0。",
+  "iconURL": "https://xananr.github.io/roewe-d7-key-builds/icon.png",
+  "website": "https://github.com/Xananr/roewe-d7-key",
+  "tintColor": "#CC4A00",
+  "nsfw": false,
+  "featuredApps": [
+    "com.xiaoan.mycarkey"
+  ],
+  "apps": [
+    {
+      "name": "车钥匙",
+      "bundleIdentifier": "com.xiaoan.mycarkey",
+      "developerName": "xiaoon",
+      "subtitle": "车辆蓝牙钥匙",
+      "localizedDescription": "车钥匙 iOS 客户端，包含后台蓝牙解锁 P0。",
+      "iconURL": "https://xananr.github.io/roewe-d7-key-builds/icon.png",
+      "tintColor": "#CC4A00",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "20261202120000",
+          "marketingVersion": "2.0.0 (20261202120000)",
+          "date": "2026-12-02T04:02:52Z",
+          "localizedDescription": "CarKey 自动构建版本。",
+          "downloadURL": "https://github.com/Xananr/roewe-d7-key-builds/releases/download/build-20261202120000/CarKey-2.0.0-20261202120000.ipa",
+          "size": 1177957,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "用于连接车辆蓝牙钥匙，读取车况并执行开锁、车窗等指令。",
+          "NSFaceIDUsageDescription": "用于验证控车操作，通过面容 ID 免输控车码。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
