@@ -6,7 +6,7 @@
   "description": "车钥匙 iOS 客户端，包含后台蓝牙解锁 P0。",
   "iconURL": "https://xananr.github.io/roewe-d7-key-builds/icon.png",
   "website": "https://github.com/Xananr/roewe-d7-key",
-  "tintColor": "#CC4A00",
+  "tintColor": "#2563EB",
   "nsfw": false,
   "featuredApps": [
     "com.xiaoan.mycarkey"
@@ -19,7 +19,7 @@
       "subtitle": "车辆蓝牙钥匙",
       "localizedDescription": "车钥匙 iOS 客户端，包含后台蓝牙解锁 P0。",
       "iconURL": "https://xananr.github.io/roewe-d7-key-builds/icon.png",
-      "tintColor": "#CC4A00",
+      "tintColor": "#2563EB",
       "category": "utilities",
       "versions": [
         {
