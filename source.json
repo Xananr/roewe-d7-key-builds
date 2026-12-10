@@ -24,6 +24,16 @@
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "20261210211703",
+          "marketingVersion": "2.0.0 (20261210211703)",
+          "date": "2026-12-10T13:17:47Z",
+          "localizedDescription": "CarKey 自动构建版本。",
+          "downloadURL": "https://github.com/Xananr/roewe-d7-key-builds/releases/download/build-20261210211703/CarKey-2.0.0-20261210211703.ipa",
+          "size": 1183207,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.0.0",
           "buildVersion": "20261210204918",
           "marketingVersion": "2.0.0 (20261210204918)",
           "date": "2026-12-10T12:50:01Z",
